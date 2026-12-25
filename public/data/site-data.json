@@ -1,38 +1,66 @@
 {
-  "version": "0.2.0",
-  "tag": "v0.2.0",
+  "version": "0.3.0",
+  "tag": "v0.3.0",
   "repo": "dcryptoniun/parget",
   "package_id": "com.mayank.parget",
   "msix_identity": "mayank.parget",
-  "release_url": "https://github.com/dcryptoniun/parget/releases/tag/v0.2.0",
+  "release_url": "https://github.com/dcryptoniun/parget/releases/tag/v0.3.0",
   "assets": [
+    {
+      "name": "Parget-Setup-x64.exe",
+      "arch": "x64",
+      "kind": "Setup Installer (EXE)",
+      "description": "Unsigned per-user Inno Setup wizard with Start Menu, Desktop shortcut, Windows login autostart, and .pg* associations.",
+      "url": "https://github.com/dcryptoniun/parget/releases/download/v0.3.0/Parget-Setup-x64.exe"
+    },
+    {
+      "name": "Parget-Setup-x64.msi",
+      "arch": "x64",
+      "kind": "Setup Installer (MSI)",
+      "description": "Unsigned per-user WiX v4 MSI installer with Start Menu, Desktop shortcut, Windows login autostart, and .pg* associations.",
+      "url": "https://github.com/dcryptoniun/parget/releases/download/v0.3.0/Parget-Setup-x64.msi"
+    },
+    {
+      "name": "Parget-Setup-arm64.exe",
+      "arch": "arm64",
+      "kind": "Setup Installer (EXE · ARM64)",
+      "description": "Native Windows on ARM unsigned Inno Setup wizard with shortcuts, autostart, and .pg* file associations.",
+      "url": "https://github.com/dcryptoniun/parget/releases/download/v0.3.0/Parget-Setup-arm64.exe"
+    },
+    {
+      "name": "Parget-Setup-arm64.msi",
+      "arch": "arm64",
+      "kind": "Setup Installer (MSI · ARM64)",
+      "description": "Native Windows on ARM unsigned WiX v4 MSI installer with shortcuts, autostart, and .pg* file associations.",
+      "url": "https://github.com/dcryptoniun/parget/releases/download/v0.3.0/Parget-Setup-arm64.msi"
+    },
     {
       "name": "Parget-Portable-x64.zip",
       "arch": "x64",
       "kind": "Portable Suite",
       "description": "parget-hub.exe, parget.exe, worker-wallpaper.exe, parget-saver.scr, locales, and SVG icon.",
-      "url": "https://github.com/dcryptoniun/parget/releases/download/v0.2.0/Parget-Portable-x64.zip"
+      "url": "https://github.com/dcryptoniun/parget/releases/download/v0.3.0/Parget-Portable-x64.zip"
     },
     {
       "name": "Parget-Portable-arm64.zip",
       "arch": "arm64",
       "kind": "Portable Suite (ARM64)",
       "description": "Native Windows on ARM build (Snapdragon X / ARM64 PCs) with zero emulation overhead.",
-      "url": "https://github.com/dcryptoniun/parget/releases/download/v0.2.0/Parget-Portable-arm64.zip"
+      "url": "https://github.com/dcryptoniun/parget/releases/download/v0.3.0/Parget-Portable-arm64.zip"
     },
     {
       "name": "parget-saver-x64.scr",
       "arch": "x64",
       "kind": "Ambient Screensaver",
       "description": "Standalone native Rust Windows screensaver (/s, /c, /p) with optional wake-lock handoff.",
-      "url": "https://github.com/dcryptoniun/parget/releases/download/v0.2.0/parget-saver-x64.scr"
+      "url": "https://github.com/dcryptoniun/parget/releases/download/v0.3.0/parget-saver-x64.scr"
     },
     {
       "name": "Parget-Samples.zip",
       "arch": "all",
       "kind": "Sample .pg* Pack",
       "description": "All five reference bundles: .pgskin, .pgwall, .pgtheme, .pgplug, and .pgpack.",
-      "url": "https://github.com/dcryptoniun/parget/releases/download/v0.2.0/Parget-Samples.zip"
+      "url": "https://github.com/dcryptoniun/parget/releases/download/v0.3.0/Parget-Samples.zip"
     }
   ],
   "packages": [

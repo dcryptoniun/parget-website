@@ -178,7 +178,7 @@ pub fn HomePage() -> impl IntoView {
                             "Windows protects LogonUI.exe on an isolated secure desktop. Rather than risky injection, Parget updates your real lockscreen wallpaper via WinRT and ships parget-saver.scr for 120Hz ambient clocks and media controls with optional LockWorkStation() handoff."
                         </p>
                         <div class="hero-cta-row" style="margin-top:1.75rem;">
-                            <A href="/download" attr:class="btn btn-primary">"Get v0.2.0 for Windows"</A>
+                            <A href="/download" attr:class="btn btn-primary">"Get v0.3.0 for Windows"</A>
                             <A href="/docs" attr:class="btn">"Read the Docs"</A>
                         </div>
                     </div>
@@ -508,6 +508,19 @@ pub fn ChangelogPage() -> impl IntoView {
             </div>
 
             <div class="container" style="padding:3rem 0 5rem;max-width:780px;display:grid;gap:1.5rem;">
+                <article class="dl-card">
+                    <div class="pkg-head">
+                        <span class="pkg-ext-tag">"v0.3.0"</span>
+                        <span class="mono" style="font-size:0.74rem;color:var(--ink-subtle);">"2026-12-25"</span>
+                    </div>
+                    <h3>"Unsigned Setup Installers (EXE + MSI) & Native Format Converter"</h3>
+                    <ul style="color:var(--ink-muted);margin:0;padding-left:1.25rem;line-height:1.75;">
+                        <li>"Added unsigned per-user Inno Setup 6 EXE (Parget-Setup-x64.exe / arm64.exe) and WiX v4 MSI (Parget-Setup-x64.msi / arm64.msi) installers."</li>
+                        <li>"Includes Start Menu shortcut, Desktop shortcut, Windows sign-in autostart (--minimized), clean uninstall, and all 5 mayank.parget.* .pg* file associations."</li>
+                        <li>"Added HKCU Run registry startup toggle inside Parget Settings."</li>
+                        <li>"External formats (.ini / .rmskin) now convert strictly into native .pgskin bundles via `parget convert` and Widget Studio before installing."</li>
+                    </ul>
+                </article>
                 <article class="dl-card">
                     <div class="pkg-head">
                         <span class="pkg-ext-tag">"v0.2.0"</span>
