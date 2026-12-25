@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="obsidian" data-radius="arch" data-material="frosted">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parget — Sculpt your Windows desktop. 100% Native Rust.</title>
+    <meta
+      name="description"
+      content="Parget (com.mayank.parget) is a zero-WebView, GPU-accelerated Windows desktop customization suite replacing Rainmeter, Lively Wallpaper, TranslucentTB, docks, and Dynamic Island in one native Rust engine."
+    />
+    <meta name="theme-color" content="#0E1014" />
+    <meta property="og:title" content="Parget — Sculpt your Windows desktop." />
+    <meta
+      property="og:description"
+      content="100% Native Rust. Zero WebView. Live Island, Glass Dock, Widget Studio, WGSL Wallpapers, and sandboxed .pg* packages."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/media/hero-surface.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="/parget.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link data-trunk rel="copy-dir" href="public/media" />
+    <link data-trunk rel="copy-dir" href="public/data" />
+    <link data-trunk rel="copy-file" href="public/parget.svg" />
+    <link data-trunk rel="css" href="styles/main.css" />
+    <link data-trunk rel="rust" href="crates/web/Cargo.toml" data-wasm-opt="z" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("parget-theme");
+          var r = localStorage.getItem("parget-radius");
+          var m = localStorage.getItem("parget-material");
+          if (t) document.documentElement.setAttribute("data-theme", t);
+          if (r) document.documentElement.setAttribute("data-radius", r);
+          if (m) document.documentElement.setAttribute("data-material", m);
+        } catch (_) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <noscript>
+      <main style="padding:2rem;font-family:sans-serif;color:#F4F1EA;background:#0E1014;">
+        <h1>Parget</h1>
+        <p>Sculpt your Windows desktop. 100% Native Rust. Enable JavaScript/WebAssembly to explore the interactive showcase.</p>
+        <p><a href="https://github.com/dcryptoniun/parget/releases" style="color:#52B6E8;">Download from GitHub Releases</a></p>
+      </main>
+    </noscript>
+  </body>
+</html>

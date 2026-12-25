@@ -1,0 +1,95 @@
+{
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "repo": "dcryptoniun/parget",
+  "package_id": "com.mayank.parget",
+  "msix_identity": "mayank.parget",
+  "release_url": "https://github.com/dcryptoniun/parget/releases/tag/v0.1.0",
+  "assets": [
+    {
+      "name": "Parget-Portable-x64.zip",
+      "arch": "x64",
+      "kind": "Portable Suite",
+      "description": "parget-hub.exe, parget.exe, worker-wallpaper.exe, parget-saver.scr, locales, and SVG icon.",
+      "url": "https://github.com/dcryptoniun/parget/releases/download/v0.1.0/Parget-Portable-x64.zip"
+    },
+    {
+      "name": "Parget-Portable-arm64.zip",
+      "arch": "arm64",
+      "kind": "Portable Suite (ARM64)",
+      "description": "Native Windows on ARM build (Snapdragon X / ARM64 PCs) with zero emulation overhead.",
+      "url": "https://github.com/dcryptoniun/parget/releases/download/v0.1.0/Parget-Portable-arm64.zip"
+    },
+    {
+      "name": "parget-saver-x64.scr",
+      "arch": "x64",
+      "kind": "Ambient Screensaver",
+      "description": "Standalone native Rust Windows screensaver (/s, /c, /p) with optional wake-lock handoff.",
+      "url": "https://github.com/dcryptoniun/parget/releases/download/v0.1.0/parget-saver-x64.scr"
+    },
+    {
+      "name": "Parget-Samples.zip",
+      "arch": "all",
+      "kind": "Sample .pg* Pack",
+      "description": "All five reference bundles: .pgskin, .pgwall, .pgtheme, .pgplug, and .pgpack.",
+      "url": "https://github.com/dcryptoniun/parget/releases/download/v0.1.0/Parget-Samples.zip"
+    }
+  ],
+  "packages": [
+    {
+      "id": "core.system-pulse",
+      "kind": "pgskin",
+      "name": "System Pulse",
+      "author": "Mayank Meena",
+      "version": "1.0.0",
+      "description": "Clean CPU, RAM, GPU, uptime, and 24-band audio FFT spectrum gauges.",
+      "tags": ["system", "minimal", "fft"],
+      "capabilities": ["read_sensors", "audio_fft"],
+      "verified": true
+    },
+    {
+      "id": "core.aurora-mesh",
+      "kind": "pgwall",
+      "name": "Aurora Mesh",
+      "author": "Mayank Meena",
+      "version": "1.0.0",
+      "description": "120Hz audio-reactive WGSL shader wallpaper with Shadertoy uniforms and CPU fallback.",
+      "tags": ["shader", "wgsl", "oled"],
+      "capabilities": ["audio_fft"],
+      "verified": true
+    },
+    {
+      "id": "core.obsidian-sky",
+      "kind": "pgtheme",
+      "name": "Obsidian Sky",
+      "author": "GerStudio",
+      "version": "1.0.0",
+      "description": "Deep mineral slate Acrylic palette with glacier-blue accents and spring presets.",
+      "tags": ["dark", "acrylic", "oled"],
+      "capabilities": [],
+      "verified": true
+    },
+    {
+      "id": "core.focus-companion",
+      "kind": "pgplug",
+      "name": "Focus Companion",
+      "author": "GerStudio",
+      "version": "0.9.0",
+      "description": "Capability-gated Rhai script emitting native declarative UI bars inside the Island.",
+      "tags": ["productivity", "rhai", "sandbox"],
+      "capabilities": ["read_sensors"],
+      "verified": true
+    },
+    {
+      "id": "core.creator-desk",
+      "kind": "pgpack",
+      "name": "Creator Desk Preset",
+      "author": "Mayank Meena",
+      "version": "1.0.0",
+      "description": "One-file suite preset uniting Obsidian Sky, Aurora Mesh, and System Pulse.",
+      "tags": ["bundle", "desk", "preset"],
+      "capabilities": ["read_sensors", "audio_fft"],
+      "verified": true
+    }
+  ]
+}
