@@ -25,13 +25,12 @@ trunk build --release
 cargo run --package xtask -- prerender
 ```
 
-## Vercel Deployment (matches `altair-website`)
-1. Import `dcryptoniun/parget-website` into Vercel.
-2. In **Project Settings → Build & Development Settings**:
-   - **Framework Preset:** `Other`
-   - **Output Directory:** `dist`
-   - **Ignored Build Step:** `exit 0` (so GitHub Actions handles cached Rust/WASM builds)
-3. Add repository secrets in GitHub: `VERCEL_TOKEN`, `VERCEL_ORG_ID`, `VERCEL_PROJECT_ID`.
+## Vercel Deployment
+Just import **`dcryptoniun/parget-website`** into Vercel — [vercel.json](vercel.json) automatically runs [scripts/build-vercel.sh](scripts/build-vercel.sh) (installs `rustup` + `wasm32-unknown-unknown` + static musl `trunk`, builds `dist/`, runs `xtask prerender`) and serves `dist/` with no extra secrets required.
+
+*(Optional — faster cached builds via GitHub Actions, matching `altair-website`)*:
+1. In **Project Settings → Build & Development Settings**, set **Ignored Build Step** to `exit 0`.
+2. Add GitHub Actions secrets in `dcryptoniun/parget-website`: `VERCEL_TOKEN`, `VERCEL_ORG_ID`, `VERCEL_PROJECT_ID`.
 
 ## License
 Dual-licensed under **MIT** or **Apache-2.0**.
