@@ -178,7 +178,7 @@ pub fn HomePage() -> impl IntoView {
                             "Windows protects LogonUI.exe on an isolated secure desktop. Rather than risky injection, Parget updates your real lockscreen wallpaper via WinRT and ships parget-saver.scr for 120Hz ambient clocks and media controls with optional LockWorkStation() handoff."
                         </p>
                         <div class="hero-cta-row" style="margin-top:1.75rem;">
-                            <A href="/download" attr:class="btn btn-primary">"Get v0.1.0 for Windows"</A>
+                            <A href="/download" attr:class="btn btn-primary">"Get v0.2.0 for Windows"</A>
                             <A href="/docs" attr:class="btn">"Read the Docs"</A>
                         </div>
                     </div>
@@ -507,7 +507,22 @@ pub fn ChangelogPage() -> impl IntoView {
                 </div>
             </div>
 
-            <div class="container" style="padding:3rem 0 5rem;max-width:780px;">
+            <div class="container" style="padding:3rem 0 5rem;max-width:780px;display:grid;gap:1.5rem;">
+                <article class="dl-card">
+                    <div class="pkg-head">
+                        <span class="pkg-ext-tag">"v0.2.0"</span>
+                        <span class="mono" style="font-size:0.74rem;color:var(--ink-subtle);">"2026-12-25"</span>
+                    </div>
+                    <h3>"Rival-Parity Feature Complete Release"</h3>
+                    <ul style="color:var(--ink-muted);margin:0;padding-left:1.25rem;line-height:1.75;">
+                        <li>"Live authenticated loopback IPC daemon + Control Hub integration controlling wallpapers, profiles, palette, and taskbar restore live."</li>
+                        <li>"Rainmeter .ini & .rmskin ZIP archive importer with path-traversal and ZIP-bomb guards, plus Widget Studio undo/redo, inspector panel, and real ArcGauge/Histogram rendering."</li>
+                        <li>"5 built-in WGSL live wallpaper shaders with polished CPU previews (Aurora Mesh, Basalt Waves, Liquid Glass Orbs, Audio Horizon FFT, Monolith Starfield), 2.5D depth parallax, slideshow transitions, and per-monitor smart pause manager."</li>
+                        <li>"TranslucentTB-class SetWindowCompositionAttribute taskbar accent control, Dock auto-hide edge reveal + pin/unpin/reorder, YASB Top Bar slot layout, and ShellExecuteW / TaskbarCreated Win32 hooks."</li>
+                        <li>"Island multi-note scratchpad, clipboard search & pinning, Volume/Brightness/Mic/Bluetooth HUD triggers, and lockscreen crisp bitmap typography renderer."</li>
+                        <li>"Sandboxed Rhai KV state store + interactive UI button action dispatch, fuzzy Flow-Launcher-class Command Palette (conversions + web bangs), and one-file .pgpack suite backup/restore."</li>
+                    </ul>
+                </article>
                 <article class="dl-card">
                     <div class="pkg-head">
                         <span class="pkg-ext-tag">"v0.1.0"</span>

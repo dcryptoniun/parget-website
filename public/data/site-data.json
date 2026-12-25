@@ -1,38 +1,38 @@
 {
-  "version": "0.1.0",
-  "tag": "v0.1.0",
+  "version": "0.2.0",
+  "tag": "v0.2.0",
   "repo": "dcryptoniun/parget",
   "package_id": "com.mayank.parget",
   "msix_identity": "mayank.parget",
-  "release_url": "https://github.com/dcryptoniun/parget/releases/tag/v0.1.0",
+  "release_url": "https://github.com/dcryptoniun/parget/releases/tag/v0.2.0",
   "assets": [
     {
       "name": "Parget-Portable-x64.zip",
       "arch": "x64",
       "kind": "Portable Suite",
       "description": "parget-hub.exe, parget.exe, worker-wallpaper.exe, parget-saver.scr, locales, and SVG icon.",
-      "url": "https://github.com/dcryptoniun/parget/releases/download/v0.1.0/Parget-Portable-x64.zip"
+      "url": "https://github.com/dcryptoniun/parget/releases/download/v0.2.0/Parget-Portable-x64.zip"
     },
     {
       "name": "Parget-Portable-arm64.zip",
       "arch": "arm64",
       "kind": "Portable Suite (ARM64)",
       "description": "Native Windows on ARM build (Snapdragon X / ARM64 PCs) with zero emulation overhead.",
-      "url": "https://github.com/dcryptoniun/parget/releases/download/v0.1.0/Parget-Portable-arm64.zip"
+      "url": "https://github.com/dcryptoniun/parget/releases/download/v0.2.0/Parget-Portable-arm64.zip"
     },
     {
       "name": "parget-saver-x64.scr",
       "arch": "x64",
       "kind": "Ambient Screensaver",
       "description": "Standalone native Rust Windows screensaver (/s, /c, /p) with optional wake-lock handoff.",
-      "url": "https://github.com/dcryptoniun/parget/releases/download/v0.1.0/parget-saver-x64.scr"
+      "url": "https://github.com/dcryptoniun/parget/releases/download/v0.2.0/parget-saver-x64.scr"
     },
     {
       "name": "Parget-Samples.zip",
       "arch": "all",
       "kind": "Sample .pg* Pack",
       "description": "All five reference bundles: .pgskin, .pgwall, .pgtheme, .pgplug, and .pgpack.",
-      "url": "https://github.com/dcryptoniun/parget/releases/download/v0.1.0/Parget-Samples.zip"
+      "url": "https://github.com/dcryptoniun/parget/releases/download/v0.2.0/Parget-Samples.zip"
     }
   ],
   "packages": [
